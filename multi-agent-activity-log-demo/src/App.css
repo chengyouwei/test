@@ -1,0 +1,204 @@
+.app-shell {
+  min-height: 100vh;
+  padding: 32px 16px;
+}
+
+.app-card {
+  max-width: 760px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+  padding: 24px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.app-header h1,
+.panel-heading h2 {
+  margin: 0;
+}
+
+.activity-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px auto;
+  gap: 12px;
+  align-items: end;
+  margin-bottom: 24px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field span {
+  font-size: 0.92rem;
+  color: #374151;
+}
+
+.field input,
+.field select,
+.primary-button,
+.secondary-button {
+  min-height: 42px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  font: inherit;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 0 12px;
+  background: #ffffff;
+}
+
+.field input:focus-visible,
+.field select:focus-visible,
+.primary-button:focus-visible,
+.secondary-button:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.primary-button,
+.secondary-button {
+  padding: 0 16px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.primary-button {
+  background: #111827;
+  color: #ffffff;
+  border-color: #111827;
+}
+
+.secondary-button {
+  background: #ffffff;
+  color: #111827;
+}
+
+.primary-button:disabled,
+.secondary-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.activity-panel {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: baseline;
+  margin-bottom: 16px;
+}
+
+.panel-heading span {
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+.status-message {
+  margin: 0;
+  padding: 16px;
+  border-radius: 12px;
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.status-error {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.activity-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.activity-item {
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fafafa;
+}
+
+.activity-item p {
+  margin: 10px 0 0;
+  color: #111827;
+}
+
+.activity-topline {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: center;
+}
+
+.activity-topline time {
+  color: #6b7280;
+  font-size: 0.88rem;
+}
+
+.action-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.action-create {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.action-update {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.action-delete {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+@media (max-width: 720px) {
+  .app-card {
+    padding: 20px;
+  }
+
+  .activity-form {
+    grid-template-columns: 1fr;
+  }
+
+  .app-header,
+  .panel-heading,
+  .activity-topline {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .activity-topline {
+    align-items: flex-start;
+  }
+}
